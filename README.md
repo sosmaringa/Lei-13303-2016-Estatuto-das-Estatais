@@ -2,6 +2,8 @@
 
 Lei nº 13.303, de 30 de junho de 2016 (Dispõe sobre o estatuto jurídico da empresa pública, da sociedade de economia mista e de suas subsidiárias, no âmbito da União, dos Estados, do Distrito Federal e dos Municípios) — texto compilado, em áudio, em português, lida do início ao fim.
 
+Áudio produzido em 12 de dezembro de 2026.
+
 **Ouça online:** https://sosmaringa.github.io/Lei-13303-2016-Estatuto-das-Estatais/
 
 ## O áudio
